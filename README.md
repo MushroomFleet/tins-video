@@ -145,11 +145,11 @@ Attach or point to a video and ask in plain language:
 If you use this codebase in your research or project, please cite:
 
 ```bibtex
-@software{tins_video_dev,
+@software{tins_video,
   title = {TINS-Video: turning video into TINS implementation plans},
   author = {[Drift Johnson]},
   year = {2026},
-  url = {https://github.com/MushroomFleet/tins-video-dev},
+  url = {https://github.com/MushroomFleet/tins-video},
   version = {1.0.0}
 }
 ```
