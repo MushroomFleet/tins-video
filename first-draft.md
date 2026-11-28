@@ -62,6 +62,26 @@ Inputs with no on-screen overlay, rules that never triggered, sound when
 there is no audio track. List them as Open Questions, each with a
 sensible default so the plan stays buildable.
 
+### Decide What to Keep from the Screen
+
+Videos show words and names: titles, labels, messages, brands. Whether
+the plan keeps them depends on the project.
+
+- **The video is the user's own work, or the goal is to rebuild or
+  document it:** keep text and names exactly as shown.
+- **The video is a reference for something new:** describe what each
+  piece of text does, then write new wording and new names.
+
+If the request does not make this clear, ask once before writing. State
+the choice at the top of the plan so later stages follow it.
+
+✅ Good (reference for something new): "A full-width warning banner
+with a 20-second countdown appears on crossing the boundary. Wording:
+'LEAVING FLIGHT ZONE'."
+
+❌ Avoid: copying the banner text from the video into an original
+project, or renaming the labels in a rebuild of the user's own app.
+
 ### Plan for Placeholders
 
 A video contains no assets. The first build uses stand-ins: primitives
