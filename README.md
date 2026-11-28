@@ -105,9 +105,9 @@ agy plugin validate --strict ./tins-video
 agy plugin install ./tins-video
 ```
 
-### Anywhere else
+### Other models (non-Claude, non-Gemini)
 
-The contents of `SKILL.md` work as a system prompt.
+The two plugin packages are specific to Claude and Antigravity. For other models, such as OpenAI's, use the plain skill folder if your tool loads skills. If it does not, pasting the contents of `SKILL.md` in as a system prompt still works, provided the model can take video as input.
 
 ### Requirements
 
