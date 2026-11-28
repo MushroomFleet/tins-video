@@ -130,6 +130,8 @@ Attach or point to a video and ask in plain language:
 ## Related
 
 - [There Is No Source](https://thereisnosource.com): the TINS paradigm and specification.
+- [TINS skill](https://github.com/MushroomFleet/TINS-for-Skills): the TINS skill that TINS-Video builds on.
+- [TINS Background](https://mushroomfleet.substack.com/p/the-redundancy-that-wasnt): the thinking behind TINS.
 - [MushroomFleet on GitHub][github-url]: other TINS projects and skills.
 
 [github-url]: https://github.com/MushroomFleet/
