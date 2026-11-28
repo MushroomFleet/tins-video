@@ -78,12 +78,38 @@ And a measured value next to an assumed one:
 
 ## Installation
 
-This repository provides the skill in two forms:
+This repository provides the same skill in three packages. Install one of them, not several.
 
-- `tins-video.skill`: the skill on its own, for assistants that load skill folders.
-- `tins-video.plugin`: the same skill packaged as a plugin.
+| File | For | Contains |
+|------|-----|----------|
+| `tins-video.skill` | Any assistant that loads skill folders | `tins-video/SKILL.md` |
+| `tins-video.plugin` | Claude plugin installs | The skill plus a Claude plugin manifest |
+| `tins-video-AG.zip` | Google Antigravity plugin installs | The skill plus an Antigravity `plugin.json` |
 
-Both are zip archives containing a single `SKILL.md`. If your assistant uses a different mechanism, the contents of `SKILL.md` work as a system prompt.
+All three are zip archives and the skill text is identical in each.
+
+### As a skill
+
+Unzip `tins-video.skill` and place the `tins-video` folder where your assistant looks for skills. In Antigravity that is `.agents/skills/` in a workspace. No plugin is needed for this route.
+
+### As a Claude plugin
+
+Open `tins-video.plugin` in Claude and accept the install.
+
+### As a Google Antigravity plugin
+
+Unzip `tins-video-AG.zip`, then install the resulting `tins-video` folder:
+
+```bash
+agy plugin validate --strict ./tins-video
+agy plugin install ./tins-video
+```
+
+### Anywhere else
+
+The contents of `SKILL.md` work as a system prompt.
+
+### Requirements
 
 You need a model that can take video as input. The TINS skill is a useful companion but is not required.
 
